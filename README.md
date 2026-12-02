@@ -5,7 +5,7 @@
 ---
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2000&color=F2DEC5&center=true&vCenter=true&width=500&lines=Hello+there!+👋;I'm+Avijit+Roy;Front+End+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2000&color=F2DEC5&center=true&vCenter=true&width=500&lines=Hello+there!+👋;I'm+Avijit+Roy;Back+End+Developer;Node.JS+Developer" />
 </div>
 
 ---
@@ -135,6 +135,10 @@ I enjoy crafting modern UI, clean layouts, smooth animations, and interactive ex
 </div>
 
 ---
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+</p>
 
 
 ⭐ **Thanks for visiting my profile!**
