@@ -18,15 +18,23 @@
 
 ## 🚀 About Me
 
-Hi, I'm **Avijit Roy**, a Front-End Developer focused on creating elegant, responsive, and user-friendly web interfaces.
+Hi, I'm **Avijit Roy**, a Backend Developer.
+
+- 🚀 Backend Developer specializing in **Node.js** and **Express.js**
+- 💾 Experienced with **MongoDB**, **Mongoose**, and **REST APIs**
+- 🔐 Passionate about **Authentication**, **JWT**, **RBAC**, and Backend Security
+- 🌱 Currently learning **Redis**, **Docker**, and **System Design**
+- ⚽ Guitarist and coding enthusiast
 
 I work with:
 
 - **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.JS, Express.JS
 - **Styling:** Bootstrap, Tailwind CSS
+- **Database:** MongoDb, My SQL
 - **Dev Tools:** Git & GitHub
 
-I enjoy crafting modern UI, clean layouts, smooth animations, and interactive experiences.
+I enjoy crafting modern API's, AI Integration, Complex Codings.
 
 ---
 
