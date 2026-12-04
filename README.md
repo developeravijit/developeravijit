@@ -179,10 +179,6 @@ I enjoy crafting modern API's, AI Integration, Complex Codings.
   <img src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="tel:+918910806300">
-  <img src="https://img.shields.io/badge/Call-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Call me" />
-</a>
-
 <a href="https://github.com/developeravijit">
   <img src="https://img.shields.io/badge/GitHub-%2312100E.svg?style=for-the-badge&logo=github&logoColor=white" />
 </a>
