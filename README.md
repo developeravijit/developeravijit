@@ -15,7 +15,9 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=developeravijit&label=Profile%20Views&color=F2DEC5&style=flat" />
+  <a href="https://avijitroy-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/View_Portfolio-Visit_My_Site-black?style=for-the-badge&logo=about.me&logoColor=white" alt="View my portfolio" />
+  </a>
 </p>
 
 ---
